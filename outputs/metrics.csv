@@ -1,0 +1,5 @@
+model,MAE,RMSE,R2,MAPE,improvement_pct,cv_MAE
+Baseline (same weekday last week),62.69,118.409,0.442,21.509,0.0,
+Linear Regression,30.78,40.761,0.934,8.483,50.901,27.857
+Random Forest (tuned),27.105,36.579,0.947,7.379,56.763,26.888
+XGBoost (tuned),26.522,35.942,0.949,7.303,57.694,27.313
