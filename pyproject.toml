@@ -1,5 +1,16 @@
 [project]
-name = "pythonproject"
+name = "mess-demand-forecaster"
 version = "0.1.0"
+description = "Forecasts hostel mess meal demand (plates per meal) with a Streamlit dashboard."
+readme = "README.md"
 requires-python = ">=3.11"
-dependencies = []
+dependencies = [
+    "numpy>=1.26",
+    "pandas>=2.1",
+    "scikit-learn>=1.3",
+    "xgboost>=2.0",
+    "streamlit>=1.36",
+    "plotly>=5.20",
+    "joblib>=1.3",
+    "matplotlib>=3.8",
+]
