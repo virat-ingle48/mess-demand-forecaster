@@ -4,5 +4,4 @@ __pycache__/
 .idea/
 .vscode/
 
-# trained model: recreate with `python train.py` (about 25 MB)
 model.joblib
