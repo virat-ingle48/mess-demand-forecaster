@@ -18,7 +18,7 @@ If you skip `train.py`, the dashboard offers a one-click "Prepare data and train
 
 | File | What it does |
 |---|---|
-| `generate_data.py` | Makes ~3,100 synthetic meals (Aug 2022 to Nov 2026) with weekday, menu, exam, holiday, break, weather and noise |
+| `generate_data.py` | Makes ~6,050 synthetic meals (Aug 2022 to Nov 2026) with weekday, menu, exam, holiday, break, weather and noise |
 | `common.py` | Loading, cleaning and feature engineering shared by training and the dashboard |
 | `train.py` | Time-based split, baseline vs Linear Regression vs Random Forest vs XGBoost, tuning, metrics, saving |
 | `app.py` | Dashboard: Predict, Insights, Model performance, Data |
